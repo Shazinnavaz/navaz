@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NAVAZ</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" data-header>
+      <a class="brand" href="#home" aria-label="NAVAZ home">NAVAZ</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-menu-toggle>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="site-nav" id="site-nav" data-nav>
+        <a href="#dreams">Dreams</a>
+        <a href="#redbull">RedBull</a>
+        <a href="#atelier">Atelier</a>
+        <a href="#journal">Journal</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="home" aria-labelledby="hero-title">
+        <img src="assets/navaz-dreams-hero.png" alt="A young boy looking toward a bright future and his dreams" />
+        <div class="hero-shade"></div>
+        <div class="hero-content">
+          <p class="eyebrow">Dream / Design / Launch</p>
+          <h1 id="hero-title">NAVAZ</h1>
+          <p class="hero-copy">
+            A bold creative space for young ambition, future ideas, and digital projects built to move from dream to
+            reality.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#redbull">View RedBull Project</a>
+            <a class="button secondary" href="#dreams">Explore Vision</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="intro band">
+        <div class="intro-stat">
+          <strong>01</strong>
+          <span>clear vision</span>
+        </div>
+        <p>
+          NAVAZ is about the moment a dream starts looking possible: the focus, the energy, and the first prototype that
+          turns imagination into something people can see.
+        </p>
+        <div class="intro-stat">
+          <strong>100%</strong>
+          <span>forward motion</span>
+        </div>
+      </section>
+
+      <section class="section" id="dreams" aria-labelledby="dreams-title">
+        <div class="section-heading">
+          <p class="eyebrow">Dreams</p>
+          <h2 id="dreams-title">From A Small Thought To A Big Finish</h2>
+        </div>
+
+        <div class="collection-grid">
+          <article class="collection-card stone">
+            <span>01</span>
+            <h3>Imagine</h3>
+            <p>Start with a picture of the future that feels personal, brave, and worth chasing.</p>
+          </article>
+          <article class="collection-card textile">
+            <span>02</span>
+            <h3>Build</h3>
+            <p>Turn the idea into screens, structure, motion, and a prototype people can experience.</p>
+          </article>
+          <article class="collection-card metal">
+            <span>03</span>
+            <h3>Fulfill</h3>
+            <p>Keep refining until the work carries energy, confidence, and a clear purpose.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="project" id="redbull" aria-labelledby="redbull-title">
+        <div class="project-copy">
+          <p class="eyebrow">Figma Project</p>
+          <h2 id="redbull-title">RedBull Concept Prototype</h2>
+          <p>
+            Your RedBull Figma project is now included as a featured prototype link, so visitors can jump directly from
+            the NAVAZ page into the interactive design.
+          </p>
+          <a
+            class="button primary"
+            href="https://www.figma.com/proto/m0Xa269CDWr2X36QrRCyTi/Untitled?node-id=15-1456&p=f&viewport=-452%2C226%2C0.37&t=5Xw8668OFPhwRDdC-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=10%3A2&page-id=0%3A1"
+            target="_blank"
+            rel="noopener"
+          >
+            Open Figma Prototype
+          </a>
+        </div>
+        <div class="project-panel" aria-hidden="true">
+          <span>RedBull</span>
+          <strong>Prototype</strong>
+          <p>Energy, motion, ambition, and interactive product storytelling.</p>
+        </div>
+      </section>
+
+      <section class="atelier" id="atelier" aria-labelledby="atelier-title">
+        <div>
+          <p class="eyebrow">Atelier</p>
+          <h2 id="atelier-title">Design With Energy And Intention</h2>
+        </div>
+        <div class="atelier-copy">
+          <p>
+            Every NAVAZ project starts with a clear emotion, then turns it into layout, interaction, hierarchy, and a
+            visual system that feels ready to present.
+          </p>
+          <ul>
+            <li>Landing page direction</li>
+            <li>Prototype presentation</li>
+            <li>Visual storytelling</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="journal section" id="journal" aria-labelledby="journal-title">
+        <div class="section-heading">
+          <p class="eyebrow">Journal</p>
+          <h2 id="journal-title">Recent Notes</h2>
+        </div>
+        <div class="journal-list">
+          <a href="#contact">
+            <span>Mindset</span>
+            <strong>How a dream becomes a design direction</strong>
+          </a>
+          <a href="#redbull">
+            <span>Prototype</span>
+            <strong>Building an energy-led RedBull concept in Figma</strong>
+          </a>
+          <a href="#contact">
+            <span>Launch</span>
+            <strong>Presenting work with clarity and confidence</strong>
+          </a>
+        </div>
+      </section>
+
+      <section class="contact" id="contact" aria-labelledby="contact-title">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2 id="contact-title">Build The Next Dream</h2>
+        </div>
+        <form class="contact-form">
+          <label>
+            <span>Name</span>
+            <input type="text" name="name" autocomplete="name" />
+          </label>
+          <label>
+            <span>Email</span>
+            <input type="email" name="email" autocomplete="email" />
+          </label>
+          <label class="wide">
+            <span>Project</span>
+            <textarea name="project" rows="4"></textarea>
+          </label>
+          <button class="button primary" type="submit">Send Inquiry</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>NAVAZ</span>
+      <p>Dream-focused design, prototypes, and creative direction.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
